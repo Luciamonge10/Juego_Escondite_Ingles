@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un, Dos, Tres - Escondite Inglés</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎯 Un, Dos, Tres 🎯</h1>
+            <p>¡El Escondite Inglés! - Juego Tradicional Infantil</p>
+        </div>
+
+        <div class="content">
+            <div class="rules-section">
+                <h2>📋 Reglas del Juego</h2>
+                
+                <div class="rule-item">
+                    <strong>🎯 Objetivo:</strong> Alcanzar la pared sin que el guardián te vea moviéndote.
+                </div>
+                
+                <div class="rule-item">
+                    <strong>👥 Jugadores:</strong> Un guardián se vuelve contra la pared, el resto se coloca a varios metros detrás.
+                </div>
+                
+                <div class="rule-item">
+                    <strong>🎵 La Canción:</strong> El guardián canta "¡Un, dos, tres, el escondite inglés!" y se gira rápidamente.
+                </div>
+                
+                <div class="rule-item">
+                    <strong>🏃‍♂️ Movimiento:</strong> Los jugadores se mueven solo mientras dura la canción.
+                </div>
+                
+                <div class="rule-item">
+                    <strong>👀 ¡Pillado!</strong> Si el guardián ve a alguien moviéndose, debe volver a la línea de salida.
+                </div>
+                
+                <div class="rule-item">
+                    <strong>🏆 Victoria:</strong> El primero en tocar la pared gana. El último será el próximo guardián.
+                </div>
+
+                <div class="benefits">
+                    <h3>🌟 Beneficios del Juego</h3>
+                    <div class="benefit-item">
+                        <strong>⚖️ Control corporal:</strong> Mejora el equilibrio y la coordinación
+                    </div>
+                    <div class="benefit-item">
+                        <strong>🎯 Concentración:</strong> Desarrolla la atención y los reflejos
+                    </div>
+                    <div class="benefit-item">
+                        <strong>🧠 Estrategia:</strong> Enseña a planificar movimientos
+                    </div>
+                    <div class="benefit-item">
+                        <strong>👥 Socialización:</strong> Fomenta el juego en grupo
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-section">
+                <h2>🎮 Simulador del Juego</h2>
+                
+                <div class="game-area" id="gameArea">
+                    <div class="wall"></div>
+                    <div class="guardian" id="guardian">👨‍🏫</div>
+                    <div class="player" id="player1" style="bottom: 20px; left: 50px;">🧒</div>
+                    <div class="player" id="player2" style="bottom: 20px; left: 100px;">👧</div>
+                    <div class="player" id="player3" style="bottom: 20px; left: 150px;">🧑</div>
+                </div>
+
+                <div class="song-display" id="songDisplay">
+                    ¡Haz clic en "Iniciar Ronda" para comenzar!
+                </div>
+
+                <div class="controls">
+                    <button class="btn" onclick="startRound()" id="startBtn">🎵 Iniciar Ronda</button>
+                    <button class="btn" onclick="resetGame()">🔄 Reiniciar</button>
+                    <button class="btn" onclick="movePlayersRandomly()">🎲 Movimiento Aleatorio</button>
+                </div>
+
+                <div class="status" id="status">
+                    ¡Presiona "Iniciar Ronda" para empezar el juego!
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
